@@ -5,21 +5,21 @@
 class Rampart < Formula
   desc "Policy, approval and audit for AI coding agents"
   homepage "https://rampart.sh"
-  version "1.12.1"
+  version "1.12.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/peg/rampart/releases/download/v1.12.1/rampart_1.12.1_darwin_amd64.tar.gz"
-      sha256 "f48c2b21d7e17a28dcf5081cbce2a1516d694f91bb78dd23430c97707dcd2438"
+      url "https://github.com/peg/rampart/releases/download/v1.12.2/rampart_1.12.2_darwin_amd64.tar.gz"
+      sha256 "ce94931376d013ef7ba6442d0814db1351cc54b8d3e0866d2c5d2a97d204556c"
 
       define_method(:install) do
         bin.install "rampart"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/peg/rampart/releases/download/v1.12.1/rampart_1.12.1_darwin_arm64.tar.gz"
-      sha256 "94c95d4a89a8d7279d253059490cc5b065c0c546f98e63716e5730ff9c61f32c"
+      url "https://github.com/peg/rampart/releases/download/v1.12.2/rampart_1.12.2_darwin_arm64.tar.gz"
+      sha256 "d68acb1a5a00b302c12ed77883a370b4586c1aae47711ad321172ff1f0c34b14"
 
       define_method(:install) do
         bin.install "rampart"
@@ -29,15 +29,15 @@ class Rampart < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/peg/rampart/releases/download/v1.12.1/rampart_1.12.1_linux_amd64.tar.gz"
-      sha256 "a599a4c6d0b47b19c42d2bac9cb6182563badd8b558f63bdf6975b5aa5619419"
+      url "https://github.com/peg/rampart/releases/download/v1.12.2/rampart_1.12.2_linux_amd64.tar.gz"
+      sha256 "fb3a4f30b969d1ec8ff70b3245fdabb5871c1c1b2ad2daf47b16228329599d85"
       define_method(:install) do
         bin.install "rampart"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/peg/rampart/releases/download/v1.12.1/rampart_1.12.1_linux_arm64.tar.gz"
-      sha256 "8e08c71abd52a58cc73a0384882d109206a2232721227d17a5902a558e4a8ab0"
+      url "https://github.com/peg/rampart/releases/download/v1.12.2/rampart_1.12.2_linux_arm64.tar.gz"
+      sha256 "9b802fb2e63a35fd509614cdfefb85952183b094712b88df2b60c364faf8e129"
       define_method(:install) do
         bin.install "rampart"
       end
